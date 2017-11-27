@@ -30,4 +30,3 @@
 ## ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
 ## Upload app ขึ้น Play Store
 <a href="https://play.google.com/store/apps/details?id=kmitl.finalproject.nattapon58070036.tapwinner&hl=th">![TapWinner](https://github.com/smarty0123/final_project_android/blob/master/TapWinners/imageforwiki/google%20play.png)</a>
-## Video
