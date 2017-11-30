@@ -26,7 +26,7 @@
 * ตัวอย่างของ response ของ API
 ## ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน
 ## ใส่ Link ของไฟล์ APK
-[TapWinner](https://drive.google.com/file/d/16_4LGOezx4HAqjxZ84MApY7sFpXuOaPl/view?usp=sharing)
+[TapWinner](https://drive.google.com/file/d/1KJKHlxHLB5vfCuLZqg7yGbdt2ylhu8cA/view)
 ## ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
 [MonkeyTest](https://www.youtube.com/watch?v=rqWE8iTDev0&t=7s)
 ## Upload app ขึ้น Play Store
