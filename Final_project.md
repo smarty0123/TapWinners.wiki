@@ -21,11 +21,11 @@
 8. หน้าห้องแชท<br>
 ![chatroom](https://github.com/smarty0123/final_project_android/blob/master/TapWinners/imageforwiki/chatroom.PNG)
 ## APIs ที่ใช้งาน ประกอบไปด้วย
-Firebase API
+### Firebase API
 * Firebase databaseใช้ในการจัดการฐานข้อมูล<br>
 * Firebase cloud-messaging ใช้ในการส่ง notification<br>
-Facebook API
-* ใช้ในการลงทะเบียนเข้าสู่ระบบ
+### Facebook API
+* ใช้ในการลงทะเบียนเพื่อเข้าสู่เกม
 ## ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน
 coming soon
 ## ใส่ Link ของไฟล์ APK
