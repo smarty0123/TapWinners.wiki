@@ -21,6 +21,7 @@
 8. หน้าห้องแชท<br>
 ![chatroom](https://github.com/smarty0123/final_project_android/blob/master/TapWinners/imageforwiki/chatroom.PNG)
 ## สรุป APIs ที่ใช้งาน ประกอบไปด้วย
+Firebase ใช้ในการจัดการฐานข้อมูล<br>
 * ชื่อ URL ของ
 * ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
 * ตัวอย่างของ response ของ API
