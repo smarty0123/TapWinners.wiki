@@ -26,6 +26,7 @@ Firebase ใช้ในการจัดการฐานข้อมูล<b
 * ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
 * ตัวอย่างของ response ของ API
 ## ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน
+coming soon
 ## ใส่ Link ของไฟล์ APK
 [TapWinner](https://drive.google.com/file/d/1KJKHlxHLB5vfCuLZqg7yGbdt2ylhu8cA/view)
 ## ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
