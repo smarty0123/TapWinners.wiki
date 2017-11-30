@@ -20,11 +20,12 @@
 ![vsfriendresult](https://github.com/smarty0123/final_project_android/blob/master/TapWinners/imageforwiki/vsfriendresult.PNG)
 8. หน้าห้องแชท<br>
 ![chatroom](https://github.com/smarty0123/final_project_android/blob/master/TapWinners/imageforwiki/chatroom.PNG)
-## สรุป APIs ที่ใช้งาน ประกอบไปด้วย
-Firebase ใช้ในการจัดการฐานข้อมูล<br>
-* ชื่อ URL ของ
-* ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
-* ตัวอย่างของ response ของ API
+## APIs ที่ใช้งาน ประกอบไปด้วย
+Firebase API
+* Firebase databaseใช้ในการจัดการฐานข้อมูล<br>
+* Firebase cloud-messaging ใช้ในการส่ง notification<br>
+Facebook API
+* ใช้ในการลงทะเบียนเข้าสู่ระบบ
 ## ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน
 coming soon
 ## ใส่ Link ของไฟล์ APK
