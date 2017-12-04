@@ -26,9 +26,9 @@
 * Firebase cloud-messaging ใช้ในการส่ง notification<br>
 ### Facebook API
 * ใช้ในการลงทะเบียนเพื่อเข้าสู่เกม
-## ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน
+## Link ของ VDO สำหรับการนำเสนอผลงาน
 [Present App](https://youtu.be/P-K8kbb7Xuk)
-## ใส่ Link ของไฟล์ APK
+## Link ของไฟล์ APK
 [TapWinner](https://drive.google.com/file/d/1KJKHlxHLB5vfCuLZqg7yGbdt2ylhu8cA/view)
 ## ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
 [MonkeyTest](https://www.youtube.com/watch?v=rqWE8iTDev0&t=7s)
