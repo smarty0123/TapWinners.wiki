@@ -28,6 +28,7 @@
 * ใช้ในการลงทะเบียนเพื่อเข้าสู่เกม
 ## Link ของ VDO สำหรับการนำเสนอผลงาน
 [Present App](https://youtu.be/P-K8kbb7Xuk)
+[Other Review](https://youtu.be/ezhNWJRbaGY)
 ## Link ของไฟล์ APK
 [TapWinner](https://drive.google.com/file/d/1KJKHlxHLB5vfCuLZqg7yGbdt2ylhu8cA/view)
 ## ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
