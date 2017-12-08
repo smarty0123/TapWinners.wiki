@@ -22,8 +22,8 @@
 ![chatroom](https://github.com/smarty0123/final_project_android/blob/master/TapWinners/imageforwiki/chatroom.PNG)
 ## APIs ที่ใช้งาน ประกอบไปด้วย
 ### Firebase API
-* Firebase databaseใช้ในการจัดการฐานข้อมูล<br>
-* Firebase cloud-messaging ใช้ในการส่ง notification<br>
+* Firebase databaseใช้ในการจัดการฐานข้อมูล เพื่อเก็บคะแนนของผู้เล่นและเพื่อเก็บข้อมูลการแชท<br>
+* Firebase cloud-messaging เพื่อใช้ในการส่ง notification<br>
 ### Facebook API
 * ใช้ในการลงทะเบียนเพื่อเข้าสู่เกม
 ## Link ของ VDO สำหรับการนำเสนอผลงาน
